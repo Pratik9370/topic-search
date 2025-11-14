@@ -15,13 +15,15 @@ This project is a simple React component that displays a list of topics and allo
 
 # Project Structure
 
-src/  
-│- components/
-            |- TopicSearch.jsx  
-            |- TopicSearch.css
-│- App.jsx  
-│- main.jsx  
-│- index.css  
+src/
+│
+├── components/
+│     ├── TopicSearch.jsx
+│     └── TopicSearch.css
+│
+├── App.jsx
+├── main.jsx
+└── index.css 
 
 
 
